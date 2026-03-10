@@ -2,6 +2,8 @@
 
 Shader-driven cel shading for Unreal Engine 5.7 projects.
 
+> Plugin not included in this example project. Install the plugin from the fab.com marketplace, or copy it into the project Plugins folder.
+
 ## What it does
 
 - Applies quantized lighting bands in a fullscreen post process pass.
